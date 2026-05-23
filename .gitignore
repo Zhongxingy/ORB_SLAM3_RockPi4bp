@@ -1,0 +1,31 @@
+# 编译产物
+build/
+lib/
+bin/
+*.o
+*.a
+*.so
+*.exe
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 编辑器临时文件
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# 数据集和大型文件（可选）
+*.bag
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# 日志文件
+*.log
